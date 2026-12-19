@@ -138,6 +138,10 @@ kobweb {
                     rel = "stylesheet"
                     href = basePath.prependTo("/prism/prism.css")
                 }
+                link {
+                    rel = "stylesheet"
+                    href = basePath.prependTo("/styles/ratings.css")
+                }
                 script {
                     src = basePath.prependTo("/prism/prism.js")
                 }

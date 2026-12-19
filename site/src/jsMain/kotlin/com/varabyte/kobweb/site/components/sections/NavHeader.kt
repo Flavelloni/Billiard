@@ -112,8 +112,10 @@ fun NavHeader() {
 
             Row(
                 Modifier
-                    .margin(0.px, 12.px)
-                    .gap(0.55.cssRem)
+                    .styleModifier {
+                        property("margin", "0 clamp(0px, calc(10vw - 36px), 12px)")
+                        property("gap", "clamp(2px, calc(12.5vw - 40px), 8.8px)")
+                    }
                     .fontSize(1.5.cssRem),
                 verticalAlignment = Alignment.CenterVertically
             ) {
