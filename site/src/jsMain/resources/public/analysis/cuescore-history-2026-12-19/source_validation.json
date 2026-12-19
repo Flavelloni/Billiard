@@ -1,0 +1,156 @@
+{
+  "sample_size": 15,
+  "date_matches": 15,
+  "checks": [
+    {
+      "player_id": "11151241",
+      "tournament_id": "12078133",
+      "history_date": "2022-01-18",
+      "api_utc_start": "2022-01-18T17:00:00Z",
+      "api_timezone": "Europe/Berlin",
+      "api_local_start_date": "2022-01-18",
+      "matches": true,
+      "api_url": "https://api.cuescore.com/tournament/?id=12078133"
+    },
+    {
+      "player_id": "8227535",
+      "tournament_id": "8217313",
+      "history_date": "2020-09-14",
+      "api_utc_start": "2020-09-14T16:00:00Z",
+      "api_timezone": "Europe/Oslo",
+      "api_local_start_date": "2020-09-14",
+      "matches": true,
+      "api_url": "https://api.cuescore.com/tournament/?id=8217313"
+    },
+    {
+      "player_id": "1944604",
+      "tournament_id": "1560446",
+      "history_date": "2017-08-02",
+      "api_utc_start": "2017-08-02T16:20:00Z",
+      "api_timezone": "Europe/Oslo",
+      "api_local_start_date": "2017-08-02",
+      "matches": true,
+      "api_url": "https://api.cuescore.com/tournament/?id=1560446"
+    },
+    {
+      "player_id": "2085431",
+      "tournament_id": "1102676",
+      "history_date": "2014-09-18",
+      "api_utc_start": "2014-09-18T08:00:00Z",
+      "api_timezone": "Europe/Oslo",
+      "api_local_start_date": "2014-09-18",
+      "matches": true,
+      "api_url": "https://api.cuescore.com/tournament/?id=1102676"
+    },
+    {
+      "player_id": "2574158",
+      "tournament_id": "2573385",
+      "history_date": "2018-05-14",
+      "api_utc_start": "2018-05-14T16:00:00Z",
+      "api_timezone": "Europe/Oslo",
+      "api_local_start_date": "2018-05-14",
+      "matches": true,
+      "api_url": "https://api.cuescore.com/tournament/?id=2573385"
+    },
+    {
+      "player_id": "16667896",
+      "tournament_id": "16606282",
+      "history_date": "2022-07-10",
+      "api_utc_start": "2022-07-10T18:00:00Z",
+      "api_timezone": "Europe/Oslo",
+      "api_local_start_date": "2022-07-10",
+      "matches": true,
+      "api_url": "https://api.cuescore.com/tournament/?id=16606282"
+    },
+    {
+      "player_id": "69871786",
+      "tournament_id": "69798916",
+      "history_date": "2025-10-06",
+      "api_utc_start": "2025-10-06T16:00:00Z",
+      "api_timezone": "Europe/Oslo",
+      "api_local_start_date": "2025-10-06",
+      "matches": true,
+      "api_url": "https://api.cuescore.com/tournament/?id=69798916"
+    },
+    {
+      "player_id": "54042724",
+      "tournament_id": "53387008",
+      "history_date": "2025-01-19",
+      "api_utc_start": "2025-01-19T14:00:00Z",
+      "api_timezone": "Europe/Oslo",
+      "api_local_start_date": "2025-01-19",
+      "matches": true,
+      "api_url": "https://api.cuescore.com/tournament/?id=53387008"
+    },
+    {
+      "player_id": "88271758",
+      "tournament_id": "86423461",
+      "history_date": "2026-08-31",
+      "api_utc_start": "2026-08-31T16:00:00Z",
+      "api_timezone": "Europe/Oslo",
+      "api_local_start_date": "2026-08-31",
+      "matches": true,
+      "api_url": "https://api.cuescore.com/tournament/?id=86423461"
+    },
+    {
+      "player_id": "1141525",
+      "tournament_id": "1141492",
+      "history_date": "2016-10-10",
+      "api_utc_start": "2016-10-10T16:00:00Z",
+      "api_timezone": "Europe/Oslo",
+      "api_local_start_date": "2016-10-10",
+      "matches": true,
+      "api_url": "https://api.cuescore.com/tournament/?id=1141492"
+    },
+    {
+      "player_id": "8563408",
+      "tournament_id": "11701768",
+      "history_date": "2021-12-29",
+      "api_utc_start": "2021-12-29T18:00:00Z",
+      "api_timezone": "Europe/Oslo",
+      "api_local_start_date": "2021-12-29",
+      "matches": true,
+      "api_url": "https://api.cuescore.com/tournament/?id=11701768"
+    },
+    {
+      "player_id": "2167690",
+      "tournament_id": "2093244",
+      "history_date": "2018-01-22",
+      "api_utc_start": "2018-01-22T17:00:00Z",
+      "api_timezone": "Europe/Oslo",
+      "api_local_start_date": "2018-01-22",
+      "matches": true,
+      "api_url": "https://api.cuescore.com/tournament/?id=2093244"
+    },
+    {
+      "player_id": "36349861",
+      "tournament_id": "88910536",
+      "history_date": "2011-12-18",
+      "api_utc_start": "2011-12-18T07:00:00Z",
+      "api_timezone": "Europe/Riga",
+      "api_local_start_date": "2011-12-18",
+      "matches": true,
+      "api_url": "https://api.cuescore.com/tournament/?id=88910536"
+    },
+    {
+      "player_id": "94074166",
+      "tournament_id": "94037644",
+      "history_date": "2026-12-07",
+      "api_utc_start": "2026-12-07T17:00:00Z",
+      "api_timezone": "Europe/Oslo",
+      "api_local_start_date": "2026-12-07",
+      "matches": true,
+      "api_url": "https://api.cuescore.com/tournament/?id=94037644"
+    },
+    {
+      "player_id": "1024799",
+      "tournament_id": "1024184",
+      "history_date": "2015-11-16",
+      "api_utc_start": "2015-11-16T17:00:00Z",
+      "api_timezone": "Europe/Oslo",
+      "api_local_start_date": "2015-11-16",
+      "matches": true,
+      "api_url": "https://api.cuescore.com/tournament/?id=1024184"
+    }
+  ]
+}

@@ -68,45 +68,31 @@ private fun RatingStar(sizePx: Int, leftPercent: Int, topPercent: Int, scale: Do
 }
 
 @Composable
-fun EightBallToolIcon(sizePx: Int, modifier: Modifier = Modifier) {
+fun RatingHistoryToolIcon(sizePx: Int, modifier: Modifier = Modifier) {
     Div(
         attrs = modifier
             .size(sizePx.px)
-            .borderRadius(50.percent)
-            .backgroundColor(Color.rgb(16, 18, 22))
-            .border(2.px, LineStyle.Solid, Color.rgba(255, 255, 255, 0.22f))
+            .borderRadius(24.px)
+            .backgroundColor(Color.rgba(99, 164, 255, 0.14f))
+            .border(1.px, LineStyle.Solid, Color.rgba(99, 164, 255, 0.42f))
             .position(Position.Relative)
             .styleModifier {
-                property("box-shadow", "inset 0 14px 20px rgba(255,255,255,0.1), 0 14px 30px rgba(0,0,0,0.24)")
+                property("box-shadow", "inset 0 1px 0 rgba(255,255,255,0.16)")
             }
-            .toAttrs()
+            .toAttrs { attr("aria-hidden", "true") }
     ) {
-        Div(
-            attrs = Modifier
-                .position(Position.Absolute)
-                .left(50.percent)
-                .top(50.percent)
-                .size((sizePx * 0.48).px)
-                .borderRadius(50.percent)
-                .backgroundColor(Colors.White)
-                .styleModifier { property("transform", "translate(-50%, -50%)") }
-                .toAttrs()
-        )
-        Span(
-            attrs = Modifier
-                .position(Position.Absolute)
-                .left(50.percent)
-                .top(50.percent)
-                .fontSize((sizePx * 0.26).px)
-                .fontWeight(FontWeight.Bold)
-                .color(Color.rgb(15, 16, 18))
-                .styleModifier {
-                    property("transform", "translate(-50%, -50%)")
-                    property("line-height", "1")
-                }
-                .toAttrs()
-        ) {
-            Text("8")
+        listOf(0.26, 0.43, 0.64).forEachIndexed { index, barHeight ->
+            Div(
+                attrs = Modifier
+                    .position(Position.Absolute)
+                    .left((21 + index * 23).percent)
+                    .width((sizePx * 0.15).px)
+                    .height((sizePx * barHeight).px)
+                    .borderRadius(3.px)
+                    .backgroundColor(Color.rgb(137, 188, 255))
+                    .styleModifier { property("bottom", "18%") }
+                    .toAttrs()
+            )
         }
     }
 }

@@ -17,7 +17,6 @@ import com.varabyte.kobweb.compose.ui.modifiers.*
 import com.varabyte.kobweb.compose.ui.styleModifier
 import com.varabyte.kobweb.compose.ui.toAttrs
 import com.varabyte.kobweb.navigation.Anchor
-import com.varabyte.kobweb.navigation.BasePath
 import com.varabyte.kobweb.silk.init.InitSilk
 import com.varabyte.kobweb.silk.init.InitSilkContext
 import com.varabyte.kobweb.silk.style.CssStyle
@@ -31,7 +30,7 @@ import com.varabyte.kobweb.silk.theme.colors.palette.color
 import com.varabyte.kobweb.silk.theme.colors.palette.toPalette
 import com.varabyte.kobweb.silk.theme.colors.shifted
 import com.varabyte.kobweb.site.components.style.dividerBoxShadow
-import com.varabyte.kobweb.site.components.widgets.EightBallToolIcon
+import com.varabyte.kobweb.site.components.widgets.RatingHistoryToolIcon
 import com.varabyte.kobweb.site.components.widgets.LiveTournamentToolIcon
 import com.varabyte.kobweb.site.components.widgets.OverlapToolIcon
 import com.varabyte.kobweb.site.components.widgets.RatingToolIcon
@@ -124,8 +123,8 @@ fun NavHeader() {
                 HeaderToolLink("/obk-live-tournament-probabilities", language.text("Live tournament probabilities", "Live turneringssjanser")) {
                     LiveTournamentToolIcon(30)
                 }
-                HeaderToolLink("/8-ball-prediction", language.text("8 ball prediction", "8-ball prediksjon")) {
-                    EightBallToolIcon(30)
+                HeaderToolLink("/rating-history-analysis", language.text("Rating history analysis", "Rating og CueScore-historikk")) {
+                    RatingHistoryToolIcon(30)
                 }
                 HeaderToolLink("/pool-trainer", language.text("Fractional aiming", "Fraksjonssikting")) {
                     OverlapToolIcon(30)
@@ -139,7 +138,7 @@ fun NavHeader() {
 @Composable
 private fun HeaderToolLink(href: String, title: String, icon: @Composable () -> Unit) {
     Anchor(
-        href = BasePath.prependTo(href),
+        href = href,
         attrs = Modifier
             .padding(0.22.cssRem)
             .borderRadius(999.px)

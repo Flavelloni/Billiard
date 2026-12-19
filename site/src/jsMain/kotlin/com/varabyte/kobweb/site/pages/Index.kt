@@ -31,7 +31,7 @@ import com.varabyte.kobweb.core.init.InitRouteContext
 import com.varabyte.kobweb.core.layout.Layout
 import com.varabyte.kobweb.navigation.Anchor
 import com.varabyte.kobweb.site.components.layouts.PageLayoutData
-import com.varabyte.kobweb.site.components.widgets.EightBallToolIcon
+import com.varabyte.kobweb.site.components.widgets.RatingHistoryToolIcon
 import com.varabyte.kobweb.site.components.widgets.LiveTournamentToolIcon
 import com.varabyte.kobweb.site.components.widgets.OverlapToolIcon
 import com.varabyte.kobweb.site.components.widgets.RatingToolIcon
@@ -79,13 +79,13 @@ private val homeTools = listOf(
         icon = { size -> LiveTournamentToolIcon(size) },
     ),
     HomeTool(
-        titleEnglish = "8 Ball Prediction",
-        titleNorwegian = "8-ball prediksjon",
-        subtitleEnglish = "Pick the next ball from real match layouts.",
-        subtitleNorwegian = "Velg neste ball fra ekte kampoppsett.",
-        href = "/8-ball-prediction",
+        titleEnglish = "Rating Analysis",
+        titleNorwegian = "Ratinganalyse",
+        subtitleEnglish = "Graph, full analysis, and data on player ratings and CueScore history.",
+        subtitleNorwegian = "Graf, full analyse og data om rating og CueScore-historikk.",
+        href = "/rating-history-analysis",
         accent = Color.rgb(99, 164, 255),
-        icon = { size -> EightBallToolIcon(size) },
+        icon = { size -> RatingHistoryToolIcon(size) },
     ),
     HomeTool(
         titleEnglish = "Fractional Aiming",
@@ -100,7 +100,7 @@ private val homeTools = listOf(
 
 @InitRoute
 fun initHomePage(ctx: InitRouteContext) {
-    ctx.data.add(PageLayoutData("Pool Buddy", "Pool tools for aiming practice, Performance Ratings, and 8-ball shot prediction."))
+    ctx.data.add(PageLayoutData("Pool Buddy", "Pool tools for aiming practice, Performance Ratings, live tournaments, and rating history analysis."))
 }
 
 @Page
@@ -148,7 +148,7 @@ fun HomePage() {
                     .styleModifier { property("text-align", "center") }
                     .toAttrs()
             ) {
-                Text(language.text("Choose a tool for aiming practice, Performance Ratings, or 8-ball shot prediction.", "Velg et verktøy for siktetrening, Performance Rating eller 8-ball prediksjon."))
+                Text(language.text("Explore aiming practice, Performance Ratings, live tournaments, and rating history analysis.", "Utforsk siktetrening, Performance Rating, live turneringer og analyse av CueScore-historikk."))
             }
         }
 

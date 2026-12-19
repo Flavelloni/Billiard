@@ -1,0 +1,25 @@
+{
+  "source_commit": "09461ee99b6dae7b530f6900fbf144006f53b8fc",
+  "source_url": "https://github.com/Flavelloni/Cue-Score/blob/09461ee99b6dae7b530f6900fbf144006f53b8fc/combined/player_fargo_ratings.csv",
+  "source_sha256": "421515ff1bf531867717042ca7c00b281a6600dac32cfc3f286e32b4602007fa",
+  "as_of": "2026-12-19",
+  "total_source_players": 1156,
+  "numeric_rating_players": 1034,
+  "requested_players": 1034,
+  "matched_players": 1032,
+  "lookup_errors": [
+    {
+      "player_id": "4759047",
+      "player_name": "Geir Anfinsen",
+      "error": "HTTPError: HTTP Error 410: Gone"
+    },
+    {
+      "player_id": "86091817",
+      "player_name": "André Henriksen",
+      "error": "HTTPError: HTTP Error 410: Gone"
+    }
+  ],
+  "http_requests_this_run": 3163,
+  "elapsed_seconds": 636.0341379999882,
+  "tenure_definition": "Years since earliest public tournament start date, not registration date."
+}
