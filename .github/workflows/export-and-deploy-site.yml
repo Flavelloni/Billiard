@@ -22,7 +22,8 @@ concurrency:
 
 jobs:
   export:
-    runs-on: ubuntu-latest
+    # Kobweb's bundled Playwright 1.55 does not support Ubuntu 26.04.
+    runs-on: ubuntu-24.04
     defaults:
       run:
         shell: bash
